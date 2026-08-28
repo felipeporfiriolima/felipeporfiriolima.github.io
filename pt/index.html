@@ -150,6 +150,10 @@
 							<button class="filter-btn active" data-filter="all">
 								Todos
 							</button>
+							
+							<button class="filter-btn" data-filter="sql">
+								SQL Server
+							</button>
 						
 							<button class="filter-btn" data-filter="databricks">
 								Databricks
@@ -160,6 +164,68 @@
 							</button>
 							
 						</div>
+						
+					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="sql">
+						<div class="flex-grow-1">
+						
+							<div class="project-divider">
+								<span>SQL Server • Otimização de Desempenho</span>
+							</div>
+			
+							<h3 class="mb-0">SQL Server Racionalização de Índices & Otimização de Desempenho</h3>
+							<p>
+								Projeto de engenharia de desempenho de banco de dados focado na identificação e remoção de índices redundantes do SQL Server.
+								A análise combina metadados de índices, estatísticas de carga de trabalho e utilização de armazenamento para identificar oportunidades seguras de racionalização de índices,
+								resultando na liberação de aproximadamente 16,66 GB de armazenamento de índices.
+							</p>
+			
+							<h4>Racionalização de Índices</h4>
+			
+							<ul>
+								<li>
+									Duplicatas Exatas: Identificação de índices com definições de KEY, INCLUDE e FILTER idênticas.
+								</li>
+			
+								<li>
+									Sobreposição de Chave + INCLUDE: Análise de índices com as mesmas colunas de chave e colunas incluídas diferentes.
+								</li>
+			
+								<li>
+									Análise de carga de trabalho: avaliação de operações de leitura, gravação, busca, varredura e consulta antes da remoção do índice.
+								</li>
+								
+								<li>
+									Otimização de armazenamento: identificação de índices redundantes com custo significativo de armazenamento e manutenção.
+								</li>
+							</ul>
+			
+							<h4>Implementações Técnicas</h4>
+			
+							<ul>
+								<li>T-SQL automação em múltiplos bancos de dados SQL Server</li>
+								<li>SQL Server DMVs para análise de uso de índices e de armazenamento</li>
+								<li>KEY / INCLUDE comparação de estruturas</li>
+								<li>Detecção de redundância e sobreposição de índices</li>
+							</ul>
+			
+							<h4>Tecnologias</h4>
+			
+							<p>
+								Microsoft SQL Server | T-SQL | SQL Server DMVs | Racionalização de Índices | Otimização de Desempenho | Análise de Desempenho de Consultas
+							</p>
+			
+							<a class="btn btn-primary"
+							href="https://github.com/felipeporfiriolima/sql_index_optimization"
+							target="_blank"
+							rel="noopener noreferrer">
+			
+								<i class="fab fa-github"></i>
+								Ver projeto no GitHub
+			
+							</a>
+			
+						</div>
+					</div>
 			
 					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="databricks">
 						<div class="flex-grow-1">
