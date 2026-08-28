@@ -145,8 +145,23 @@
 				<div class="resume-section-content">
 			
 					<h2 class="mb-5">Projetos</h2>
+					
+						<div class="project-filters mb-5">
+							<button class="filter-btn active" data-filter="all">
+								Todos
+							</button>
+						
+							<button class="filter-btn" data-filter="databricks">
+								Databricks
+							</button>
+						
+							<button class="filter-btn" data-filter="python">
+								Python
+							</button>
+							
+						</div>
 			
-					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="databricks">
 						<div class="flex-grow-1">
 							<div class="project-divider">
 								<span>Databricks • Engenheiro de Dados</span>
@@ -224,7 +239,7 @@
 						</div>
 					</div>
 					
-					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="databricks">
 						<div class="flex-grow-1">
 							<div class="project-divider">
 								<span>Databricks • Engenharia Avançada em Delta Lake & Otimização</span>
@@ -273,7 +288,7 @@
 						</div>
 					</div>
 					
-					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="python">
 						<div class="flex-grow-1">
 							<div class="project-divider">
 								<span>Python • Engenheiro de Dados + IA Engenharia (RAG/LLM)</span>
@@ -341,7 +356,7 @@
 								<span class="fa-li">
 									<i class="fas fa-trophy text-warning"></i>
 								</span>
-								<strong>Credenciamento Fundamentals Databricks</strong>
+								<strong>Credenciamento Databricks - Fundamentos</strong>
 								<br>
 								<small class="text-muted">Obtido em: Agosto de 2026</small>
 							</li>
@@ -349,6 +364,26 @@
 			
 						<a class="btn btn-outline-primary"
 						href="https://credentials.databricks.com/f9d3ed56-7bd3-4404-b3c4-cc4a85094008"
+						target="_blank"
+						rel="noopener noreferrer">
+							<i class="fas fa-award"></i> Ver Credencial
+						</a>
+					</div>
+					
+					<div class="mb-4">
+						<ul class="fa-ul mb-2">
+							<li>
+								<span class="fa-li">
+									<i class="fas fa-trophy text-warning"></i>
+								</span>
+								<strong>Credenciamento Databricks - Lakehouse Architecture Fundamentals</strong>
+								<br>
+								<small class="text-muted">Obtido em: Agosto de 2026</small>
+							</li>
+						</ul>
+			
+						<a class="btn btn-outline-primary"
+						href="https://credentials.databricks.com/150fdaf3-a148-4d9d-af8d-d239ee3fc6a8#acc.Alnzwujm"
 						target="_blank"
 						rel="noopener noreferrer">
 							<i class="fas fa-award"></i> Ver Credencial
@@ -383,5 +418,59 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="../js/scripts.js"></script>
+		<script>
+		document.addEventListener("DOMContentLoaded", function () {
+		
+			const buttons = document.querySelectorAll(".filter-btn");
+			const projects = document.querySelectorAll(".project-item");
+		
+			console.log("Botões encontrados:", buttons.length);
+			console.log("Projetos encontrados:", projects.length);
+		
+			buttons.forEach(function (button) {
+		
+				button.addEventListener("click", function () {
+		
+					const filter = this.getAttribute("data-filter");
+		
+					console.log("Filtro selecionado:", filter);
+		
+					// Remove active de todos os botões
+					buttons.forEach(function (btn) {
+						btn.classList.remove("active");
+					});
+		
+					// Adiciona active ao botão clicado
+					this.classList.add("active");
+		
+					// Filtra os projetos
+					projects.forEach(function (project) {
+		
+						const category = project.getAttribute("data-category");
+		
+						console.log(
+							"Projeto:",
+							project.querySelector("h3")?.textContent,
+							"| Categoria:",
+							category
+						);
+		
+						if (
+							filter === "all" ||
+							(category && category.includes(filter))
+						) {
+							project.classList.remove("project-hidden");
+						} else {
+							project.classList.add("project-hidden");
+						}
+		
+					});
+		
+				});
+		
+			});
+		
+		});
+		</script>
     </body>
 </html>
