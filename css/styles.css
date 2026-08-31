@@ -11238,3 +11238,28 @@ body {
 .project-item.project-hidden {
     display: none !important;
 }
+
+.key-achievements {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.achievement {
+    display: flex;
+    flex-direction: column;
+}
+
+.achievement strong {
+    color: #000 !important;
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.achievement span {
+    color: #555 !important;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
