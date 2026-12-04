@@ -31,4 +31,19 @@ window.addEventListener('DOMContentLoaded', event => {
         });
     });
 
+    // Project filters
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projects = document.querySelectorAll('.project-item');
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const filter = button.getAttribute('data-filter');
+            filterButtons.forEach(btn => btn.classList.toggle('active', btn === button));
+            projects.forEach(project => {
+                const category = project.getAttribute('data-category');
+                const visible = filter === 'all' || (category && category.includes(filter));
+                project.classList.toggle('project-hidden', !visible);
+            });
+        });
+    });
+
 });

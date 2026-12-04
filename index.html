@@ -19,13 +19,16 @@
 		<meta property="og:image" content="https://felipeporfiriolima.github.io/assets/img/profile.jpg">
 		<meta property="og:type" content="website">
 		<link rel="canonical" href="https://felipeporfiriolima.github.io/">
+		<link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/">
+		<link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/pt/">
+		<link rel="alternate" hreflang="x-default" href="https://felipeporfiriolima.github.io/">
     </head>
     <body id="page-top">
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
             <a class="navbar-brand js-scroll-trigger" href="#page-top">
                 <span class="d-block d-lg-none">Felipe Porfirio</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.jpg" alt="..." /></span>
+                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.jpg" alt="Felipe Porfirio - Senior Data Engineer" /></span>
             </a>
 			<div class="language-switch">
 				<a href="pt/index.html">PT</a>
@@ -118,7 +121,8 @@
 					<div class="mt-4">
 						<a class="btn btn-primary"
 						href="assets/docs/CV/CV - Felipe Porfirio.pdf"
-						target="_blank">
+						target="_blank"
+						rel="noopener noreferrer">
 							<i class="fas fa-file-pdf"></i>
 							Download Resume
 						</a>
@@ -165,7 +169,7 @@
 					<div class="skill-card">
 						<h4>Data Architecture</h4>
 						<p>
-							Modelagem Dimensional · Change Tracking · Star Schema · Data Warehouse · SSIS · SSAS 
+							Dimensional Modeling · Change Tracking · Star Schema · Data Warehouse · SSIS · SSAS 
 						</p>
 					</div>	
 					</div>					
@@ -295,7 +299,7 @@
 							<h4>Solution Architecture</h4>
 					
 							<p>
-								Data → Delta Table → Otimização → Performance → Governança
+								Data Generation → Delta Table → Optimization → Performance → Governance
 							</p>
 							
 							<h4>Technologies</h4>
@@ -572,59 +576,5 @@
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
 		
-		<script>
-		document.addEventListener("DOMContentLoaded", function () {
-		
-			const buttons = document.querySelectorAll(".filter-btn");
-			const projects = document.querySelectorAll(".project-item");
-		
-			console.log("Botões encontrados:", buttons.length);
-			console.log("Projetos encontrados:", projects.length);
-		
-			buttons.forEach(function (button) {
-		
-				button.addEventListener("click", function () {
-		
-					const filter = this.getAttribute("data-filter");
-		
-					console.log("Filtro selecionado:", filter);
-		
-					// Remove active de todos os botões
-					buttons.forEach(function (btn) {
-						btn.classList.remove("active");
-					});
-		
-					// Adiciona active ao botão clicado
-					this.classList.add("active");
-		
-					// Filtra os projetos
-					projects.forEach(function (project) {
-		
-						const category = project.getAttribute("data-category");
-		
-						console.log(
-							"Projeto:",
-							project.querySelector("h3")?.textContent,
-							"| Categoria:",
-							category
-						);
-		
-						if (
-							filter === "all" ||
-							(category && category.includes(filter))
-						) {
-							project.classList.remove("project-hidden");
-						} else {
-							project.classList.add("project-hidden");
-						}
-		
-					});
-		
-				});
-		
-			});
-		
-		});
-		</script>
     </body>
 </html>

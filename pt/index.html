@@ -18,6 +18,10 @@
 		<meta property="og:description" content="Engenheiro de Dados especializado em Databricks, Apache Spark, Delta Lake, SQL Server e pipelines ETL/ELT.">
 		<meta property="og:image" content="https://felipeporfiriolima.github.io/assets/img/profile.jpg">
 		<meta property="og:type" content="website">
+		<link rel="canonical" href="https://felipeporfiriolima.github.io/pt/">
+		<link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/">
+		<link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/pt/">
+		<link rel="alternate" hreflang="x-default" href="https://felipeporfiriolima.github.io/">
     </head>
     <body id="page-top">
         <!-- Navigation-->
@@ -120,8 +124,9 @@
 			
 					<div class="mt-4">
 						<a class="btn btn-primary"
-						href="assets/docs/CV/CV - Felipe Porfirio.pdf"
-						target="_blank">
+						href="../assets/docs/curriculo/Curriculo - Felipe Porfirio.pdf"
+						target="_blank"
+						rel="noopener noreferrer">
 							<i class="fas fa-file-pdf"></i>
 							Baixar Currículo
 						</a>
@@ -587,59 +592,5 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="../js/scripts.js"></script>
-		<script>
-		document.addEventListener("DOMContentLoaded", function () {
-		
-			const buttons = document.querySelectorAll(".filter-btn");
-			const projects = document.querySelectorAll(".project-item");
-		
-			console.log("Botões encontrados:", buttons.length);
-			console.log("Projetos encontrados:", projects.length);
-		
-			buttons.forEach(function (button) {
-		
-				button.addEventListener("click", function () {
-		
-					const filter = this.getAttribute("data-filter");
-		
-					console.log("Filtro selecionado:", filter);
-		
-					// Remove active de todos os botões
-					buttons.forEach(function (btn) {
-						btn.classList.remove("active");
-					});
-		
-					// Adiciona active ao botão clicado
-					this.classList.add("active");
-		
-					// Filtra os projetos
-					projects.forEach(function (project) {
-		
-						const category = project.getAttribute("data-category");
-		
-						console.log(
-							"Projeto:",
-							project.querySelector("h3")?.textContent,
-							"| Categoria:",
-							category
-						);
-		
-						if (
-							filter === "all" ||
-							(category && category.includes(filter))
-						) {
-							project.classList.remove("project-hidden");
-						} else {
-							project.classList.add("project-hidden");
-						}
-		
-					});
-		
-				});
-		
-			});
-		
-		});
-		</script>
     </body>
 </html>
