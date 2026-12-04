@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://felipeporfiriolima.github.io/sitemap.xml

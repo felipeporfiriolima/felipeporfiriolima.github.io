@@ -1,596 +1,524 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-		<meta name="description" content="Felipe Porfirio - Engenheiro de Dados Sênior especializado em Databricks, Apache Spark, Delta Lake, SQL Server, ETL/ELT e projetos de Engenharia de Dados." />
-		<meta name="author" content="Felipe Porfirio" />
-        <title>Felipe Porfirio | Engenheiro de Dados Sênior</title>
-        <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="../css/styles.css" rel="stylesheet" />
-		<meta property="og:title" content="Felipe Porfirio | Engenheiro de Dados Sênior">
-		<meta property="og:description" content="Engenheiro de Dados especializado em Databricks, Apache Spark, Delta Lake, SQL Server e pipelines ETL/ELT.">
-		<meta property="og:image" content="https://felipeporfiriolima.github.io/assets/img/profile.jpg">
-		<meta property="og:type" content="website">
-		<link rel="canonical" href="https://felipeporfiriolima.github.io/pt/">
-		<link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/">
-		<link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/pt/">
-		<link rel="alternate" hreflang="x-default" href="https://felipeporfiriolima.github.io/">
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Felipe Porfirio</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="../assets/img/profile.jpg" alt="Felipe Porfirio - Engenheiro de Dados Sênior" /></span>
-            </a>
-			<div class="language-switch">
-				<a href="index.html" class="active">PT</a>
-				<span>|</span>
-				<a href="../index.html">EN</a>
-			</div>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">Sobre</a></li>
-					<li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Habilidades Técnicas</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projetos</a></li>
-					<li class="nav-item"><a class="nav-link js-scroll-trigger" href="#certifications">Certificações</a></li>
-					
-                </ul>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Felipe Porfirio | Engenheiro de Dados Sênior</title>
+    <meta name="description" content="Felipe Porfirio - Engenheiro de Dados Sênior com mais de 10 anos em performance de SQL Server, ETL/ELT, Databricks, Delta Lake e pipelines de dados para RAG." />
+    <meta name="author" content="Felipe Porfirio" />
+    <meta name="theme-color" content="#0b1220" />
+
+    <link rel="canonical" href="https://felipeporfiriolima.github.io/pt/" />
+    <link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://felipeporfiriolima.github.io/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://felipeporfiriolima.github.io/pt/" />
+    <meta property="og:title" content="Felipe Porfirio | Engenheiro de Dados Sênior" />
+    <meta property="og:description" content="Mais de 10 anos deixando plataformas de dados mais rápidas e confiáveis: performance em SQL Server, ETL/ELT, Databricks, Delta Lake e pipelines para RAG." />
+    <meta property="og:image" content="https://felipeporfiriolima.github.io/assets/img/og-image-pt.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico" />
+
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link href="../css/styles.css" rel="stylesheet" />
+    <link href="../css/custom.css" rel="stylesheet" />
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Felipe Porfirio de Lima",
+        "jobTitle": "Engenheiro de Dados Sênior",
+        "url": "https://felipeporfiriolima.github.io/pt/",
+        "image": "https://felipeporfiriolima.github.io/assets/img/profile.jpg",
+        "sameAs": [
+            "https://www.linkedin.com/in/felipe-porfirio-lima/",
+            "https://github.com/felipeporfiriolima"
+        ],
+        "knowsAbout": ["Engenharia de Dados", "SQL Server", "Otimização de Performance", "ETL", "Databricks", "Apache Spark", "Delta Lake", "Python", "RAG"]
+    }
+    </script>
+</head>
+<body id="page-top">
+
+    <!-- Icon sprite -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+        <symbol id="i-github" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+        <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></symbol>
+        <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></symbol>
+    </svg>
+
+    <!-- Navegação -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+        <a class="navbar-brand js-scroll-trigger" href="#page-top">
+            <span class="d-block d-lg-none">Felipe Porfirio</span>
+            <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="../assets/img/profile.jpg" alt="Felipe Porfirio - Engenheiro de Dados Sênior" width="160" height="160" /></span>
+        </a>
+        <div class="sidebar-tools">
+            <div class="language-switch" aria-label="Idioma">
+                <a href="./" aria-current="page">PT</a>
+                <a href="../" hreflang="en" lang="en">EN</a>
             </div>
-        </nav>
-        <!-- Page Content-->
-        <div class="container-fluid p-0">
-            <!-- Sobre-->
-			<section class="resume-section" id="about">
-				<div class="resume-section-content">
-			
-					<h1 class="mb-0">
-						Felipe Porfirio
-					</h1>
-			
-					<div class="subheading mb-4">
-						Engenheiro de Dados Sênior
-					</div>
-			
-					<p class="lead mb-3">
-						<strong>Engenheiro de Dados Sênior com mais de 10 anos de experiência</strong>
-						em Engenharia de Dados, SQL Server, ETL/ELT e Engenharia de Performance.
-					</p>
-			
-					<p class="lead mb-4">
-						Especializado em <strong>SQL Server, Python, Databricks, PySpark, Delta Lake</strong>
-						e <strong>Azure Data Factory</strong>, com foco no desenvolvimento de soluções
-						de dados escaláveis e otimização de performance.
-					</p>
-					
-					<div class="achievement">
-						<strong>Conquistas</strong>
-					</div>
-			
-					<div class="key-achievements mb-5">
-			
-						<div class="achievement">
-							<strong>3h → 1h20</strong>
-							<span>Otimização de Stored Procedure</span>
-						</div>
-			
-						<div class="achievement">
-							<strong>8m → 2m</strong>
-							<span>Otimização com Change Tracking</span>
-						</div>
-			
-						<div class="achievement">
-							<strong>16.66 GB</strong>
-							<span>Otimização de Índices SQL Server</span>
-						</div>
-			
-					</div>
-			
-					<h3 class="mb-3">Entre em contato</h3>
-			
-					<div class="social-icons">
-			
-						<a class="social-icon"
-						href="https://www.linkedin.com/in/felipe-porfirio-lima/"
-						target="_blank"
-						rel="noopener noreferrer"
-						aria-label="LinkedIn">
-							<i class="fab fa-linkedin-in"></i>
-						</a>
-			
-						<a class="social-icon"
-						href="mailto:limaporfirio@hotmail.com"
-						aria-label="E-mail">
-							<i class="fas fa-envelope"></i>
-						</a>
-			
-						<a class="social-icon"
-						href="https://github.com/felipeporfirio"
-						target="_blank"
-						rel="noopener noreferrer"
-						aria-label="GitHub">
-							<i class="fab fa-github"></i>
-						</a>
-			
-					</div>
-			
-					<div class="mt-4">
-						<a class="btn btn-primary"
-						href="../assets/docs/curriculo/Curriculo - Felipe Porfirio.pdf"
-						target="_blank"
-						rel="noopener noreferrer">
-							<i class="fas fa-file-pdf"></i>
-							Baixar Currículo
-						</a>
-					</div>
-			
-				</div>
-			</section>
-            <hr class="m-0" />
-			<section class="resume-section" id="skills">
-				<div class="resume-section-content">
-			
-					<h2 class="mb-5">Habilidades Técnicas</h2>
-			
-					<div class="skills-container">
-			
-						<div class="skill-card">
-							<h4>Engenharia de Dados</h4>
-							<p>
-								Databricks · Apache Spark · PySpark · Delta Lake · ETL/ELT · Spark SQL
-							</p>
-						</div>
-			
-						<div class="skill-card">
-							<h4>Bancos de Dados</h4>
-							<p>
-								Microsoft SQL Server, PostgreSQL, Oracle, MySQL
-							</p>
-						</div>
-						<div class="skill-card">
-							<h4>SQL Server & Otimização</h4>
-							<p>
-								T-SQL · Plano de Consulta · DMVs · Otimização de Indices · Otimização de performance
-							</p>
-						</div>
-						<div class="skill-card">
-							<h4>Programação</h4>
-							<p>
-								Python
-							</p>
-						</div>
-			
-						<div class="skill-card">
-							<h4>Cloud & Plataforma de Dados</h4>
-							<p>
-								Azure Data Factory · Lakehouse Architecture · Medallion Architecture
-							</p>
-						</div>
-			
-						<div class="skill-card">
-							<h4>Arquitetura de Dados</h4>
-							<p>
-								Modelagem Dimensional · Change Tracking · Star Schema · Data Warehouse · SSIS · SSAS 
-							</p>
-						</div>
-			
-					</div>
-			
-				</div>
-			</section>
-            <!-- Projects-->
-			<section class="resume-section" id="projects">
-				<div class="resume-section-content">
-			
-					<h2 class="mb-5">Projetos</h2>
-					
-						<div class="project-filters mb-5">
-							<button class="filter-btn active" data-filter="all">
-								Todos
-							</button>
-							
-							<button class="filter-btn" data-filter="databricks">
-								Databricks
-							</button>
-							
-							<button class="filter-btn" data-filter="python">
-								Python
-							</button>
-							
-							<button class="filter-btn" data-filter="sql">
-								SQL Server
-							</button>
-							
-						</div>
-						
-				<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="databricks">
-						<div class="flex-grow-1">
-							<div class="project-divider">
-								<span>Databricks • Projeto prático Engenheiro de Dados</span>
-							</div>
-			
-							<h3 class="mb-0">Databricks Sales Pipeline</h3>
-			
-							<p>
-								Projeto completo de Engenharia de Dados desenvolvido utilizando
-								Databricks, Apache Spark e Delta Lake.
-			
-								A solução implementa uma arquitetura Medallion
-								(camadas Bronze, Silver e Gold) para ingestão de dados,
-								processamento, validação de qualidade, aplicação de regras
-								de negócio e disponibilização de dados analíticos.
-							</p>
-			
-			
-							<h4>Arquitetura e Pipeline de Dados</h4>
-			
-							<ul>
-								<li>
-									<strong>Camada Bronze:</strong>
-									ingestão dos dados brutos utilizando Delta Lake,
-									mantendo histórico e rastreabilidade das informações.
-								</li>
-			
-								<li>
-									<strong>Camada Silver:</strong>
-									tratamento, padronização, validações de qualidade,
-									aplicação de regras de negócio e processo de quarentena
-									para dados inconsistentes.
-								</li>
-			
-								<li>
-									<strong>Camada Gold:</strong>
-									modelagem dimensional utilizando tabelas fato e dimensão
-									para consumo analítico.
-								</li>
-							</ul>
-			
-			
-							<h4>Implementações Técnicas</h4>
-			
-							<ul>
-								<li>Arquitetura Medallion (Bronze, Silver e Gold)</li>
-								<li>Armazenamento utilizando Delta Lake</li>
-								<li>Processamento Incremental de Dados</li>
-								<li>Framework de Qualidade de Dados</li>
-								<li>Padrão de Quarentena para registros inconsistentes</li>
-								<li>Modelagem Dimensional (Star Schema)</li>
-								<li>Otimização de Tabelas Delta utilizando OPTIMIZE</li>
-								<li>Materialized Views para consultas analíticas</li>
-							</ul>
-			
-			
-							<h4>Tecnologias Utilizadas</h4>
-			
-							<p>
-								Databricks | Apache Spark | PySpark | Delta Lake |
-								SQL | Python | Delta Live Tables
-							</p>
-			
-			
-							<a class="btn btn-primary"
-							href="https://github.com/felipeporfiriolima/databricks-sales-pipeline"
-							target="_blank"
-							rel="noopener noreferrer">
-			
-								<i class="fab fa-github"></i>
-								Ver projeto no GitHub
-			
-							</a>
-			
-						</div>
-					</div>
-					
-					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="databricks">
-						<div class="flex-grow-1">
-							<div class="project-divider">
-								<span>Databricks • Projeto Prático Engenharia Avançada em Delta Lake & Otimização</span>
-							</div>
-					
-							<h3 class="mb-0">Projeto de Engenharia de Performance utilizando Databricks e Delta Lake</h3>
-					
-							<p>
-								Este projeto demonstra técnicas avançadas de otimização Delta Lake utilizando Databricks e Apache Spark, 
-								com foco na melhoria de performance de workloads analíticos em um ambiente Lakehouse.
-								
-								A solução simula desafios reais de Engenharia de Dados, como o problema de Small Files, 
-								varredura ineficiente de dados e necessidade de otimização de consultas.
-							</p>
-					
-							<h4>Funcionalidades implementadas</h4>
-					
-							<ul>
-								<li>Compactação de arquivos Delta Lake utilizando OPTIMIZE</li>
-								<li>Organização dos dados utilizando ZORDER</li>
-								<li>Melhoria do Data Skipping para consultas com filtros específicos</li>
-								<li>Benchmark de performance antes e depois das otimizações</li>
-								<li>Delta Time Travel e restauração de versões históricas para recuperação e auditoria de dados</li>
-							</ul>
-					
-							<h4>Arquitetura da Solução</h4>
-					
-							<p>
-								Geração de Dados → Delta Table → Otimização → Performance → Governança
-							</p>
-							
-							<h4>Tecnologias</h4>
-					
-							<p>
-								Databricks | Delta Lake | Apache Spark | PySpark | Spark SQL | Python
-							</p>
-					
-							<a class="btn btn-primary"
-							href="https://github.com/felipeporfiriolima/delta-lake-optimization"
-							target="_blank"
-							rel="noopener noreferrer">
-								<i class="fab fa-github"></i>
-								Ver Projeto no GitHub
-							</a>
-					
-						</div>
-					</div>
-					
-					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="python">
-						<div class="flex-grow-1">
-							<div class="project-divider">
-								<span>Python • Engenheiro de Dados + IA Engenharia (RAG/LLM)</span>
-							</div>
-							<h3 class="mb-0">Pipeline de Engenharia de Dados para Busca Semântica e Aplicações com RAG</h3>
-					
-							<p>
-								Projeto desenvolvido em Python para ingestão, tratamento e indexação
-								de Ordens de Serviço em um banco vetorial utilizando ChromaDB.
-								A solução transforma informações operacionais em conhecimento
-								pesquisável por modelos de IA Generativa (LLMs), permitindo consultas
-								semânticas sobre históricos de atendimento, pareceres técnicos e
-								documentos anexos.
-							</p>
-												
-							<h4>Implementações Técnicas</h4>
-					
-							<ul>
-								<li>Extração de dados a partir do SQL Server</li>
-								<li>Processamento e padronização de Ordens de Serviço</li>
-								<li>Chunking semântico para documentos extensos</li>
-								<li>Geração de embeddings utilizando modelo multilingual-e5-base</li>
-								<li>Indexação vetorial utilizando ChromaDB</li>
-								<li>Metadados estruturados para filtros inteligentes</li>
-								<li>Processamento de anexos PDF, Word, Excel e CSV</li>
-								<li>Preparação da base para arquitetura RAG (Retrieval-Augmented Generation)</li>
-								<li>Pesquisa semântica para consumo por LLMs</li>
-							</ul>
-					
-							<h4>Arquitetura da Solução</h4>
-					
-							<p>
-								SQL Server → Python ETL → Chunking Semântico →
-								Embeddings → ChromaDB → LLM / RAG
-							</p>
-							
-							<h4>Tecnologias Utilizadas</h4>
-			
-							<p>
-								Python | ChromaDB | Embeddings | RAG | LLM | SQL Server 
-							</p>
-					
-							<a class="btn btn-primary"
-							href="https://github.com/felipeporfiriolima/intelligent-service-order-knowledge-base"
-							target="_blank"
-							rel="noopener noreferrer">
-								<i class="fab fa-github"></i>
-								Ver projeto no GitHub
-							</a>
-					
-						</div>
-					</div>
-						
-					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="sql">
-						<div class="flex-grow-1">
-						
-							<div class="project-divider">
-								<span>SQL Server • Inteligência de Desempenho de Consultas e Análise de Carga de Trabalho</span>
-							</div>
-			
-							<h3 class="mb-0">Inteligência de Desempenho de Consultas e Análise de Carga de Trabalho no SQL Server</h3>
-							<p>
-								Projeto avançado de engenharia de performance para SQL Server, desenvolvido para analisar cargas de trabalho (workloads), identificar gargalos de desempenho e fornecer insights acionáveis 
-								para otimização. A solução consolida estatísticas de execução, métricas de consumo de recursos, informações de espera (waits) e dados de planos de execução, permitindo que administradores de 
-								banco de dados e engenheiros de dados compreendam o comportamento das consultas e priorizem ações de tuning.
-							</p>
-			
-							<h4>Principais Funcionalidades</h4>
-			
-							<ul>
-								<li>
-									Análise de desempenho de consultas utilizando DMVs do SQL Server.
-								</li>
-			
-								<li>
-									Identificação de consultas com alto consumo de CPU, I/O, memória e tempo de execução.
-								</li>
-			
-								<li>
-									Detecção de padrões ineficientes de execução e gargalos de workload.
-								</li>
-								
-								<li>
-									Suporte a iniciativas de performance tuning, capacity planning e otimização de ambientes.
-								</li>
-							</ul>
-			
-							<h4>Implementações Técnicas</h4>
-			
-							<ul>
-								<li>T-SQL</li>
-								<li>Dynamic Management Views (DMVs)</li>
-								<li>Análise de Planos de Execução</li>
-							</ul>
-			
-							<h4>Valor de Negócio</h4>
-			
-							<p>
-								Fornece uma estrutura centralizada de inteligência de performance que acelera a identificação da causa raiz de problemas, reduz o tempo de troubleshooting, 
-								melhora a eficiência do banco de dados e apoia decisões de otimização baseadas em dados em ambientes corporativos SQL Server.
-							</p>
-			
-							<a class="btn btn-primary"
-							href="https://github.com/felipeporfiriolima/sql_server_workload_analysis"
-							target="_blank"
-							rel="noopener noreferrer">
-			
-								<i class="fab fa-github"></i>
-								Ver projeto no GitHub
-			
-							</a>
-			
-						</div>
-					</div>
-						
-					<div class="project-item d-flex flex-column flex-md-row justify-content-between mb-5" data-category="sql">
-						<div class="flex-grow-1">
-						
-							<div class="project-divider">
-								<span>SQL Server • Otimização de Desempenho</span>
-							</div>
-			
-							<h3 class="mb-0">SQL Server Racionalização de Índices & Otimização de Desempenho</h3>
-							<p>
-								Projeto de engenharia de desempenho de banco de dados focado na identificação e remoção de índices redundantes do SQL Server.
-								A análise combina metadados de índices, estatísticas de carga de trabalho e utilização de armazenamento para identificar oportunidades seguras de racionalização de índices,
-								resultando na liberação de aproximadamente 16,66 GB de armazenamento de índices.
-							</p>
-			
-							<h4>Racionalização de Índices</h4>
-			
-							<ul>
-								<li>
-									Duplicatas Exatas: Identificação de índices com definições de KEY, INCLUDE e FILTER idênticas.
-								</li>
-			
-								<li>
-									Sobreposição de Chave + INCLUDE: Análise de índices com as mesmas colunas de chave e colunas incluídas diferentes.
-								</li>
-			
-								<li>
-									Análise de carga de trabalho: avaliação de operações de leitura, gravação, busca, varredura e consulta antes da remoção do índice.
-								</li>
-								
-								<li>
-									Otimização de armazenamento: identificação de índices redundantes com custo significativo de armazenamento e manutenção.
-								</li>
-							</ul>
-			
-							<h4>Implementações Técnicas</h4>
-			
-							<ul>
-								<li>T-SQL automação em múltiplos bancos de dados SQL Server</li>
-								<li>SQL Server DMVs para análise de uso de índices e de armazenamento</li>
-								<li>KEY / INCLUDE comparação de estruturas</li>
-								<li>Detecção de redundância e sobreposição de índices</li>
-							</ul>
-			
-							<h4>Tecnologias</h4>
-			
-							<p>
-								Microsoft SQL Server | T-SQL | SQL Server DMVs | Racionalização de Índices | Otimização de Desempenho | Análise de Desempenho de Consultas
-							</p>
-			
-							<a class="btn btn-primary"
-							href="https://github.com/felipeporfiriolima/sql_index_optimization"
-							target="_blank"
-							rel="noopener noreferrer">
-			
-								<i class="fab fa-github"></i>
-								Ver projeto no GitHub
-			
-							</a>
-			
-						</div>
-					</div>
-								
-				</div>
-			</section>
-            <hr class="m-0" />
-            <!-- Awards-->
-			<section class="resume-section" id="certifications">
-				<div class="resume-section-content">
-					<h2 class="mb-4">Certificações e Credenciais</h2>
-			
-					<div class="mb-4">
-						<ul class="fa-ul mb-2">
-							<li>
-								<span class="fa-li">
-									<i class="fas fa-trophy text-warning"></i>
-								</span>
-								<strong>Credenciamento Databricks - Fundamentos</strong>
-								<br>
-								<small class="text-muted">Obtido em: Agosto de 2026</small>
-							</li>
-						</ul>
-			
-						<a class="btn btn-outline-primary"
-						href="https://credentials.databricks.com/f9d3ed56-7bd3-4404-b3c4-cc4a85094008"
-						target="_blank"
-						rel="noopener noreferrer">
-							<i class="fas fa-award"></i> Ver Credencial
-						</a>
-					</div>
-					
-					<div class="mb-4">
-						<ul class="fa-ul mb-2">
-							<li>
-								<span class="fa-li">
-									<i class="fas fa-trophy text-warning"></i>
-								</span>
-								<strong>Credenciamento Databricks - Lakehouse Architecture Fundamentals</strong>
-								<br>
-								<small class="text-muted">Obtido em: Agosto de 2026</small>
-							</li>
-						</ul>
-			
-						<a class="btn btn-outline-primary"
-						href="https://credentials.databricks.com/150fdaf3-a148-4d9d-af8d-d239ee3fc6a8#acc.Alnzwujm"
-						target="_blank"
-						rel="noopener noreferrer">
-							<i class="fas fa-award"></i> Ver Credencial
-						</a>
-					</div>
-			
-					<div class="mb-4">
-						<ul class="fa-ul mb-2">
-							<li>
-								<span class="fa-li">
-									<i class="fas fa-trophy text-warning"></i>
-								</span>
-								<strong>Microsoft Certified Solutions Associate (MCSA)</strong> –
-								SQL Server 2016 Database Development
-								<br>
-								<small class="text-muted">Obtido em: 2018</small>
-							</li>
-						</ul>
-			
-						<a class="btn btn-outline-primary"
-						href="https://www.credly.com/badges/127ede68-ad48-497a-ade9-3a3c0ac01603/public_url"
-						target="_blank"
-						rel="noopener noreferrer">
-							<i class="fas fa-award"></i> Ver Credencial
-						</a>
-					</div>
-			
-				</div>
-			</section>
+            <button class="theme-toggle" type="button" data-label-dark="Ativar tema escuro" data-label-light="Ativar tema claro" aria-label="Ativar tema escuro">
+                <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+            </button>
         </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="../js/scripts.js"></script>
-    </body>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experiência</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projetos</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Habilidades</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#certifications">Certificações</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container-fluid p-0">
+
+        <!-- Sobre -->
+        <section class="resume-section" id="about">
+            <div class="resume-section-content">
+                <h1 class="mb-0">Felipe Porfirio</h1>
+                <p class="hero-role">Engenheiro de Dados Sênior · SQL Server &amp; Lakehouse</p>
+
+                <p class="hero-pitch">
+                    Deixo plataformas de dados mais rápidas, baratas e confiáveis, transformando cargas lentas e
+                    consultas pesadas em pipelines em que o negócio pode confiar.
+                </p>
+                <p class="hero-text">
+                    Mais de 10 anos construindo Data Warehouses, pipelines ETL/ELT e otimizando performance em SQL Server
+                    nos segmentos financeiro, telecomunicações, varejo e farmacêutico. Hoje trabalho também com Python,
+                    Databricks, PySpark e Delta Lake, e com pipelines de RAG que tornam dados operacionais pesquisáveis por LLMs.
+                </p>
+
+                <p class="metrics-label">Resultados em produção</p>
+                <div class="metrics">
+                    <div class="metric">
+                        <span class="metric-value">−75%</span>
+                        <span class="metric-detail">8 min → 2 min</span>
+                        <span class="metric-desc">no tempo de carga ETL ao migrar para carga incremental com SQL Server Change Tracking.</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">−56%</span>
+                        <span class="metric-detail">3 h → 1 h 20 min</span>
+                        <span class="metric-desc">no tempo de uma procedure crítica, com reescrita de consultas, ajustes de regra de negócio e índices.</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">16,66 GB</span>
+                        <span class="metric-detail">de índices liberados</span>
+                        <span class="metric-desc">Índices redundantes e sobrepostos removidos em vários bancos, após análise da carga de trabalho.</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="../assets/docs/felipe-porfirio-curriculo-pt.pdf" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>
+                        Baixar currículo
+                    </a>
+                    <a class="btn btn-outline-primary js-scroll-trigger" href="#projects">Ver projetos</a>
+                    <div class="social-icons">
+                        <a class="social-icon" href="https://www.linkedin.com/in/felipe-porfirio-lima/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                        </a>
+                        <a class="social-icon" href="https://github.com/felipeporfiriolima" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                        </a>
+                        <a class="social-icon" href="mailto:limaporfirio@hotmail.com" aria-label="E-mail">
+                            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <hr class="m-0" />
+
+        <!-- Experiência -->
+        <section class="resume-section" id="experience">
+            <div class="resume-section-content">
+                <span class="section-eyebrow">Carreira</span>
+                <h2 class="mb-3">Experiência</h2>
+                <p class="section-intro">Mais de 10 anos com SQL Server e dados, do desenvolvimento de bancos para ERP a Data Warehouses corporativos e analytics.</p>
+
+                <ol class="timeline">
+                    <li class="timeline-item current">
+                        <div class="timeline-head">
+                            <h3 class="timeline-role">Desenvolvedor de Banco de Dados Sênior / Engenheiro de Dados</h3>
+                            <span class="timeline-date">Nov 2024 – Atual</span>
+                        </div>
+                        <div class="timeline-company">Global System</div>
+                        <ul>
+                            <li>Implementei carga incremental com Change Tracking, <strong>reduzindo o tempo de ETL em 75% (8 min → 2 min)</strong>.</li>
+                            <li>Otimizei cargas complexas em SQL Server com análise de planos de execução, reescrita de consultas e índices, <strong>levando uma procedure crítica de 3 h para 1 h 20 min</strong>.</li>
+                            <li>Desenvolvo e otimizo processos de Data Warehouse e pipelines ETL que alimentam BI corporativo e modelos do Power BI.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-head">
+                            <h3 class="timeline-role">Analista de Dados (foco em Engenharia de Dados)</h3>
+                            <span class="timeline-date">Dez 2022 – Nov 2024</span>
+                        </div>
+                        <div class="timeline-company">Banco BMG</div>
+                        <ul>
+                            <li>Atuei em projetos de modelagem de Data Warehouse e integração de dados no setor financeiro.</li>
+                            <li>Desenvolvi processamento de dados com SQL Server e Python para ambientes analíticos e de reporting.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-head">
+                            <h3 class="timeline-role">Desenvolvedor SQL Pleno</h3>
+                            <span class="timeline-date">Dez 2020 – Dez 2022</span>
+                        </div>
+                        <div class="timeline-company">Global System</div>
+                        <ul>
+                            <li>Desenvolvi processos ETL e soluções de banco de dados para operações de grande escala.</li>
+                            <li>Atuei em tuning de performance e troubleshooting de banco de dados.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-head">
+                            <h3 class="timeline-role">Desenvolvedor SQL Pleno</h3>
+                            <span class="timeline-date">Out 2018 – Dez 2020</span>
+                        </div>
+                        <div class="timeline-company">Pense Farma</div>
+                        <ul>
+                            <li>Desenvolvi rotinas T-SQL para aplicações críticas dos segmentos farmacêutico e varejo.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-head">
+                            <h3 class="timeline-role">Desenvolvedor SQL Júnior</h3>
+                            <span class="timeline-date">Jul 2016 – Out 2018</span>
+                        </div>
+                        <div class="timeline-company">Procfit</div>
+                        <ul>
+                            <li>Criei consultas, procedures e rotinas de integração de dados para sistemas ERP.</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <p class="mt-4 mb-0 text-muted">Bacharelado em Sistemas de Informação · Inglês: intermediário / profissional (B1)</p>
+            </div>
+        </section>
+        <hr class="m-0" />
+
+        <!-- Projetos -->
+        <section class="resume-section" id="projects">
+            <div class="resume-section-content">
+                <span class="section-eyebrow">Na prática</span>
+                <h2 class="mb-3">Projetos</h2>
+                <p class="section-intro">Projetos completos, com código, dados e benchmarks no GitHub.</p>
+
+                <div class="project-filters mb-4" role="group" aria-label="Filtrar projetos">
+                    <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+                    <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">IA &amp; RAG</button>
+                    <button class="filter-btn" type="button" data-filter="databricks" aria-pressed="false">Databricks</button>
+                    <button class="filter-btn" type="button" data-filter="sql" aria-pressed="false">SQL Server</button>
+                </div>
+
+                <div class="projects">
+
+                    <!-- RAG -->
+                    <article class="project-item" data-category="ai python">
+                        <p class="project-kicker">Engenharia de IA · Python</p>
+                        <h3>Base de Conhecimento de Ordens de Serviço para Busca Semântica e RAG</h3>
+                        <p class="project-summary">
+                            Transforma anos de Ordens de Serviço e seus anexos em uma base de conhecimento pesquisável, para
+                            que um LLM responda perguntas com base no histórico operacional real.
+                        </p>
+                        <div class="project-results">
+                            <div class="project-result"><strong>4 formatos</strong><span>anexos em PDF, Word, Excel e CSV processados</span></div>
+                            <div class="project-result"><strong>Multilíngue</strong><span>embeddings com multilingual-e5-base</span></div>
+                            <div class="project-result"><strong>Pronto para RAG</strong><span>chunks enriquecidos com metadados para filtros</span></div>
+                        </div>
+                        <ol class="flow" aria-label="Arquitetura">
+                            <li><span>SQL Server</span></li>
+                            <li><span>ETL em Python</span></li>
+                            <li><span>Chunking semântico</span></li>
+                            <li><span>Embeddings</span></li>
+                            <li><span>ChromaDB</span></li>
+                            <li><span>LLM / RAG</span></li>
+                        </ol>
+                        <details class="project-details">
+                            <summary>Detalhes técnicos</summary>
+                            <ul>
+                                <li>Extração do SQL Server, parsing e padronização das Ordens de Serviço</li>
+                                <li>Estratégia de chunking semântico que preserva o contexto de documentos longos</li>
+                                <li>Indexação vetorial no ChromaDB com metadados para filtragem híbrida</li>
+                                <li>Pipeline de processamento de anexos PDF, Word, Excel e CSV</li>
+                            </ul>
+                        </details>
+                        <div class="project-footer">
+                            <ul class="tags" aria-label="Tecnologias">
+                                <li class="tag">Python</li><li class="tag">ChromaDB</li><li class="tag">Embeddings</li><li class="tag">RAG</li><li class="tag">SQL Server</li>
+                            </ul>
+                            <a class="btn btn-primary" href="https://github.com/felipeporfiriolima/intelligent-service-order-knowledge-base" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Ver no GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Delta Lake -->
+                    <article class="project-item" data-category="databricks">
+                        <p class="project-kicker">Databricks · Engenharia de Performance</p>
+                        <h3>Otimização de Performance com Delta Lake</h3>
+                        <p class="project-summary">
+                            Reproduz o problema de arquivos pequenos (Small Files Problem) em uma tabela fato de vendas e mede,
+                            consulta a consulta, o ganho real de OPTIMIZE e ZORDER, além de Time Travel para recuperação e auditoria.
+                        </p>
+                        <div class="project-results">
+                            <div class="project-result"><strong>200 → 7</strong><span>arquivos após compactação com OPTIMIZE</span></div>
+                            <div class="project-result"><strong>até −48%</strong><span>no tempo de execução das consultas</span></div>
+                            <div class="project-result"><strong>−80%</strong><span>de dados lidos no filtro por cliente com ZORDER</span></div>
+                        </div>
+                        <ol class="flow" aria-label="Arquitetura">
+                            <li><span>Geração de dados</span></li>
+                            <li><span>Tabela Delta</span></li>
+                            <li><span>Benchmark inicial</span></li>
+                            <li><span>OPTIMIZE + ZORDER</span></li>
+                            <li><span>Novo benchmark</span></li>
+                            <li><span>Time Travel</span></li>
+                        </ol>
+                        <details class="project-details">
+                            <summary>Detalhes técnicos</summary>
+                            <ul>
+                                <li>Cenário inicial: 200 arquivos, 428 MB; três padrões de consulta medidos (intervalo de datas, filtro por cliente, agregação)</li>
+                                <li>A compactação com OPTIMIZE reduziu o tempo de 19% a 48%, conforme a consulta</li>
+                                <li>ZORDER por cliente melhorou o data skipping: 453 MB → 87 MB processados</li>
+                                <li>Time Travel usado para auditar e restaurar um registro após um update incorreto</li>
+                            </ul>
+                        </details>
+                        <div class="project-footer">
+                            <ul class="tags" aria-label="Tecnologias">
+                                <li class="tag">Databricks</li><li class="tag">Delta Lake</li><li class="tag">PySpark</li><li class="tag">Spark SQL</li>
+                            </ul>
+                            <a class="btn btn-primary" href="https://github.com/felipeporfiriolima/delta-lake-optimization" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Ver no GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Pipeline de vendas -->
+                    <article class="project-item" data-category="databricks">
+                        <p class="project-kicker">Databricks · Engenharia de Dados</p>
+                        <h3>Pipeline de Vendas no Databricks (Arquitetura Medallion)</h3>
+                        <p class="project-summary">
+                            Plataforma de dados de vendas de ponta a ponta: da ingestão bruta a um star schema pronto para
+                            análise, com regras de qualidade que isolam registros inválidos sem interromper o pipeline.
+                        </p>
+                        <div class="project-results">
+                            <div class="project-result"><strong>3 camadas</strong><span>Bronze, Silver e Gold em Delta Lake</span></div>
+                            <div class="project-result"><strong>Quarentena em 2 níveis</strong><span>erros técnicos e de regra de negócio</span></div>
+                            <div class="project-result"><strong>Star schema</strong><span>tabelas fato e dimensão para BI</span></div>
+                        </div>
+                        <ol class="flow" aria-label="Arquitetura">
+                            <li><span>Arquivos brutos</span></li>
+                            <li><span>Bronze</span></li>
+                            <li><span>Silver + qualidade</span></li>
+                            <li><span>Gold star schema</span></li>
+                            <li><span>Analytics</span></li>
+                        </ol>
+                        <details class="project-details">
+                            <summary>Detalhes técnicos</summary>
+                            <ul>
+                                <li>Bronze: schema enforcement, metadados de ingestão e captura via <code>_rescued_data</code></li>
+                                <li>Silver: limpeza, deduplicação e validação de regras de negócio com tabelas de quarentena</li>
+                                <li>Gold: modelo dimensional, materialized views e OPTIMIZE</li>
+                                <li>Processamento incremental orquestrado por Databricks Workflows; Delta Live Tables</li>
+                            </ul>
+                        </details>
+                        <div class="project-footer">
+                            <ul class="tags" aria-label="Tecnologias">
+                                <li class="tag">Databricks</li><li class="tag">Delta Lake</li><li class="tag">PySpark</li><li class="tag">Delta Live Tables</li><li class="tag">SQL</li>
+                            </ul>
+                            <a class="btn btn-primary" href="https://github.com/felipeporfiriolima/databricks-sales-pipeline" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Ver no GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Índices -->
+                    <article class="project-item" data-category="sql">
+                        <p class="project-kicker">SQL Server · Performance</p>
+                        <h3>Racionalização de Índices no SQL Server</h3>
+                        <p class="project-summary">
+                            Encontra índices duplicados e sobrepostos em vários bancos e confere o uso real pela carga de
+                            trabalho antes de qualquer remoção, liberando espaço e custo de escrita com segurança.
+                        </p>
+                        <div class="project-results">
+                            <div class="project-result"><strong>~16,66 GB</strong><span>de índices liberados</span></div>
+                            <div class="project-result"><strong>8,83 GB</strong><span>na maior otimização individual</span></div>
+                            <div class="project-result"><strong>319M+ leituras</strong><span>analisadas antes de cada mudança</span></div>
+                        </div>
+                        <ol class="flow" aria-label="Abordagem">
+                            <li><span>Metadados de índices</span></li>
+                            <li><span>Comparação KEY / INCLUDE</span></li>
+                            <li><span>DMVs de uso e espaço</span></li>
+                            <li><span>Análise de risco</span></li>
+                            <li><span>Remoção segura</span></li>
+                        </ol>
+                        <details class="project-details">
+                            <summary>Detalhes técnicos</summary>
+                            <ul>
+                                <li>Duplicados exatos: mesmas definições de KEY, INCLUDE e FILTER</li>
+                                <li>Sobreposições: mesmas colunas-chave com colunas incluídas diferentes</li>
+                                <li>Seeks, scans, lookups e updates avaliados antes de cada remoção</li>
+                                <li>Automação em T-SQL em múltiplos bancos SQL Server</li>
+                            </ul>
+                        </details>
+                        <div class="project-footer">
+                            <ul class="tags" aria-label="Tecnologias">
+                                <li class="tag">SQL Server</li><li class="tag">T-SQL</li><li class="tag">DMVs</li><li class="tag">Tuning de índices</li>
+                            </ul>
+                            <a class="btn btn-primary" href="https://github.com/felipeporfiriolima/sql_index_optimization" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Ver no GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Workload -->
+                    <article class="project-item" data-category="sql">
+                        <p class="project-kicker">SQL Server · Observabilidade</p>
+                        <h3>Inteligência de Performance de Consultas no SQL Server</h3>
+                        <p class="project-summary">
+                            Framework em T-SQL que ranqueia as consultas que mais consomem CPU, I/O e tempo, para que o esforço
+                            de tuning vá para onde gera mais impacto.
+                        </p>
+                        <div class="project-results">
+                            <div class="project-result"><strong>CPU · I/O · tempo</strong><span>consultas ranqueadas por custo</span></div>
+                            <div class="project-result"><strong>Waits e planos</strong><span>combinados para análise de causa raiz</span></div>
+                            <div class="project-result"><strong>Histórico</strong><span>resultados gravados para comparar tendências</span></div>
+                        </div>
+                        <ol class="flow" aria-label="Abordagem">
+                            <li><span>DMVs</span></li>
+                            <li><span>Estatísticas de execução</span></li>
+                            <li><span>Ranking de custo</span></li>
+                            <li><span>Tabelas de resultado</span></li>
+                            <li><span>Backlog de tuning</span></li>
+                        </ol>
+                        <details class="project-details">
+                            <summary>Detalhes técnicos</summary>
+                            <ul>
+                                <li>Identifica os maiores consumidores de CPU, I/O lógico e físico, memória e duração</li>
+                                <li>Detecta padrões de execução ineficientes e gargalos da carga de trabalho</li>
+                                <li>Apoia planejamento de capacidade e priorização do tuning</li>
+                            </ul>
+                        </details>
+                        <div class="project-footer">
+                            <ul class="tags" aria-label="Tecnologias">
+                                <li class="tag">SQL Server</li><li class="tag">T-SQL</li><li class="tag">DMVs</li><li class="tag">Planos de execução</li>
+                            </ul>
+                            <a class="btn btn-primary" href="https://github.com/felipeporfiriolima/sql_server_workload_analysis" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Ver no GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <hr class="m-0" />
+
+        <!-- Habilidades -->
+        <section class="resume-section" id="skills">
+            <div class="resume-section-content">
+                <span class="section-eyebrow">Ferramentas</span>
+                <h2 class="mb-4">Habilidades Técnicas</h2>
+                <div class="skills-container">
+                    <div class="skill-card">
+                        <h3>SQL Server &amp; Performance</h3>
+                        <ul class="tags"><li class="tag">T-SQL</li><li class="tag">Planos de execução</li><li class="tag">DMVs</li><li class="tag">Tuning de índices</li><li class="tag">Change Tracking</li></ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Engenharia de Dados</h3>
+                        <ul class="tags"><li class="tag">ETL / ELT</li><li class="tag">Carga incremental</li><li class="tag">Qualidade de dados</li><li class="tag">SSIS</li></ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Lakehouse</h3>
+                        <ul class="tags"><li class="tag">Databricks</li><li class="tag">Apache Spark</li><li class="tag">PySpark</li><li class="tag">Delta Lake</li><li class="tag">Medallion</li></ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Modelagem &amp; BI</h3>
+                        <ul class="tags"><li class="tag">Data Warehouse</li><li class="tag">Star schema</li><li class="tag">Modelagem dimensional</li><li class="tag">SSAS</li><li class="tag">Power BI</li></ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Programação &amp; IA</h3>
+                        <ul class="tags"><li class="tag">Python</li><li class="tag">Spark SQL</li><li class="tag">Embeddings</li><li class="tag">ChromaDB</li><li class="tag">RAG</li></ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Bancos de Dados &amp; Cloud</h3>
+                        <ul class="tags"><li class="tag">SQL Server</li><li class="tag">PostgreSQL</li><li class="tag">Oracle</li><li class="tag">MySQL</li><li class="tag">Azure Data Factory</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <hr class="m-0" />
+
+        <!-- Certificações -->
+        <section class="resume-section" id="certifications">
+            <div class="resume-section-content">
+                <span class="section-eyebrow">Credenciais</span>
+                <h2 class="mb-4">Certificações</h2>
+                <div class="certs">
+                    <div class="cert">
+                        <span class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span>
+                        <h3>Databricks Fundamentals Accreditation</h3>
+                        <p class="cert-meta">Databricks · Ago 2026</p>
+                        <a class="btn btn-outline-primary" href="https://credentials.databricks.com/f9d3ed56-7bd3-4404-b3c4-cc4a85094008" target="_blank" rel="noopener noreferrer">
+                            Ver credencial <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                        </a>
+                    </div>
+                    <div class="cert">
+                        <span class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span>
+                        <h3>Lakehouse Architecture Fundamentals</h3>
+                        <p class="cert-meta">Databricks Academy · Ago 2026</p>
+                        <a class="btn btn-outline-primary" href="https://credentials.databricks.com/150fdaf3-a148-4d9d-af8d-d239ee3fc6a8#acc.Alnzwujm" target="_blank" rel="noopener noreferrer">
+                            Ver credencial <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                        </a>
+                    </div>
+                    <div class="cert">
+                        <span class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span>
+                        <h3>MCSA: SQL Server 2016 Database Development</h3>
+                        <p class="cert-meta">Microsoft · 2018</p>
+                        <a class="btn btn-outline-primary" href="https://www.credly.com/badges/127ede68-ad48-497a-ade9-3a3c0ac01603/public_url" target="_blank" rel="noopener noreferrer">
+                            Ver credencial <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            © 2026 Felipe Porfirio · <a href="https://github.com/felipeporfiriolima/felipeporfiriolima.github.io" target="_blank" rel="noopener noreferrer">Código no GitHub</a>
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scripts.js"></script>
+</body>
 </html>
