@@ -2,14 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://felipeporfiriolima.github.io/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/pt/"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://felipeporfiriolima.github.io/pt/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/pt/"/>
+    <loc>https://felipeporfiriolima.github.io/carreira/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/carreira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/carreira/en/"/>
+  </url>
+  <url>
+    <loc>https://felipeporfiriolima.github.io/carreira/en/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://felipeporfiriolima.github.io/carreira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://felipeporfiriolima.github.io/carreira/en/"/>
   </url>
 </urlset>

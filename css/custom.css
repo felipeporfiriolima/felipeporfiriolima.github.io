@@ -4,26 +4,39 @@
    ========================================================================== */
 
 /* ---------- Tokens ---------- */
+/* Palette shared with the main page (css/home.css): graphite + gold. */
 :root {
-    --accent: #0f766e;
-    --accent-hover: #115e59;
-    --accent-soft: rgba(15, 118, 110, .10);
-    --bg: #f8fafc;
+    --dark: #171b22;
+    --dark-2: #20252e;
+    --gold: #cba967;
+    --gold-light: #dfbf80;
+    --gold-dark: #85652d;
+
+    --brand: var(--gold);              /* filled buttons and active states */
+    --brand-hover: var(--gold-light);
+    --on-brand: var(--dark);           /* text on --brand */
+    --accent: var(--gold-dark);        /* accent text, icons and lines on the page */
+    --accent-hover: #6b4f20;
+    --accent-soft: #f4ebd8;
+    --accent-strong: #71521c;          /* text on --accent-soft */
+    --bg: #f7f6f3;
     --surface: #ffffff;
-    --surface-2: #f1f5f9;
-    --text: #334155;
-    --heading: #0f172a;
-    --muted: #64748b;
-    --border: #e2e8f0;
-    --sidebar: #0b1220;
-    --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px rgba(15, 23, 42, .06);
+    --surface-2: #f1efea;
+    --text: #20252e;
+    --heading: #171b22;
+    --muted: #626975;
+    --border: #e5e3df;
+    --outline: #b4b3ae;
+    --outline-hover: #f1efea;
+    --sidebar: var(--dark);
+    --shadow: 0 1px 2px rgba(23, 27, 34, .05), 0 8px 24px rgba(23, 27, 34, .06);
 
     --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     --font-heading: "Space Grotesk", var(--font-body);
 
     /* Bootstrap overrides (template ships with orange) */
     --bs-primary: var(--accent);
-    --bs-primary-rgb: 15, 118, 110;
+    --bs-primary-rgb: 133, 101, 45;
     --bs-link-color: var(--accent);
     --bs-link-hover-color: var(--accent-hover);
     --bs-body-font-family: var(--font-body);
@@ -31,19 +44,22 @@
 }
 
 [data-theme="dark"] {
-    --accent: #2dd4bf;
-    --accent-hover: #5eead4;
-    --accent-soft: rgba(45, 212, 191, .12);
-    --bg: #0b1120;
-    --surface: #111a2e;
-    --surface-2: #16213a;
-    --text: #cbd5e1;
-    --heading: #f1f5f9;
-    --muted: #94a3b8;
-    --border: #1e2a44;
-    --sidebar: #060a14;
+    --accent: var(--gold);
+    --accent-hover: var(--gold-light);
+    --accent-soft: rgba(203, 169, 103, .14);
+    --accent-strong: var(--gold-light);
+    --bg: var(--dark);
+    --surface: var(--dark-2);
+    --surface-2: #282e38;
+    --text: #d4d6dc;
+    --heading: #ffffff;
+    --muted: #a7adb7;
+    --border: #2f353f;
+    --outline: #626773;
+    --outline-hover: rgba(255, 255, 255, .07);
+    --sidebar: #11151b;
     --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .25);
-    --bs-primary-rgb: 45, 212, 191;
+    --bs-primary-rgb: 203, 169, 103;
     color-scheme: dark;
 }
 
@@ -100,44 +116,34 @@ hr { border-color: var(--border); opacity: 1; }
 }
 
 .btn-primary {
-    --bs-btn-color: #fff;
-    --bs-btn-bg: var(--accent);
-    --bs-btn-border-color: var(--accent);
-    --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: var(--accent-hover);
-    --bs-btn-hover-border-color: var(--accent-hover);
-    --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: var(--accent-hover);
-    --bs-btn-active-border-color: var(--accent-hover);
+    --bs-btn-color: var(--on-brand);
+    --bs-btn-bg: var(--brand);
+    --bs-btn-border-color: var(--brand);
+    --bs-btn-hover-color: var(--on-brand);
+    --bs-btn-hover-bg: var(--brand-hover);
+    --bs-btn-hover-border-color: var(--brand-hover);
+    --bs-btn-active-color: var(--on-brand);
+    --bs-btn-active-bg: var(--brand-hover);
+    --bs-btn-active-border-color: var(--brand-hover);
     --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
-}
-
-[data-theme="dark"] .btn-primary {
-    --bs-btn-color: #04201d;
-    --bs-btn-hover-color: #04201d;
-    --bs-btn-active-color: #04201d;
 }
 
 .btn-outline-primary {
-    --bs-btn-color: var(--accent);
-    --bs-btn-border-color: var(--accent);
-    --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: var(--accent);
-    --bs-btn-hover-border-color: var(--accent);
-    --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: var(--accent-hover);
-    --bs-btn-active-border-color: var(--accent-hover);
+    --bs-btn-color: var(--heading);
+    --bs-btn-border-color: var(--outline);
+    --bs-btn-hover-color: var(--heading);
+    --bs-btn-hover-bg: var(--outline-hover);
+    --bs-btn-hover-border-color: var(--outline);
+    --bs-btn-active-color: var(--heading);
+    --bs-btn-active-bg: var(--outline-hover);
+    --bs-btn-active-border-color: var(--accent);
     --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
 }
 
-[data-theme="dark"] .btn-outline-primary {
-    --bs-btn-hover-color: #04201d;
-    --bs-btn-active-color: #04201d;
-}
-
 /* ---------- Sidebar ---------- */
+/* background (not background-color): also clears the old navy gradient set on .bg-primary in styles.css */
 #sideNav.bg-primary {
-    background-color: var(--sidebar) !important;
+    background: var(--sidebar) !important;
 }
 
 #sideNav .nav-link {
@@ -153,7 +159,21 @@ hr { border-color: var(--border); opacity: 1; }
 }
 
 #sideNav .nav-link.active {
-    box-shadow: inset 3px 0 0 var(--accent);
+    box-shadow: inset 3px 0 0 var(--brand);
+}
+
+#sideNav .nav-item-home {
+    margin-top: .75rem;
+    padding-top: .75rem;
+    border-top: 1px solid rgba(255, 255, 255, .1);
+}
+
+#sideNav .nav-link.nav-home {
+    color: var(--gold);
+}
+
+#sideNav .nav-link.nav-home:hover {
+    color: var(--gold-light);
 }
 
 #sideNav .navbar-brand .img-profile {
@@ -161,7 +181,7 @@ hr { border-color: var(--border); opacity: 1; }
 }
 
 #sideNav .navbar-toggler:focus {
-    box-shadow: 0 0 0 2px var(--accent);
+    box-shadow: 0 0 0 2px var(--brand);
 }
 
 .sidebar-tools {
@@ -214,12 +234,8 @@ hr { border-color: var(--border); opacity: 1; }
 }
 
 .language-switch a[aria-current="page"] {
-    background: var(--accent);
-    color: #fff;
-}
-
-[data-theme="dark"] .language-switch a[aria-current="page"] {
-    color: #04201d;
+    background: var(--brand);
+    color: var(--on-brand);
 }
 
 .theme-toggle {
@@ -370,9 +386,9 @@ section.resume-section {
 }
 
 .social-icons .social-icon:hover {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #fff;
+    background: var(--brand);
+    border-color: var(--brand);
+    color: var(--on-brand);
     transform: translateY(-3px);
 }
 
@@ -484,7 +500,7 @@ section.resume-section {
     padding: .25rem .65rem;
     border-radius: 999px;
     background: var(--accent-soft);
-    color: var(--accent);
+    color: var(--accent-strong);
     line-height: 1.5;
 }
 
@@ -518,13 +534,9 @@ section.resume-section {
 }
 
 .filter-btn.active {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #fff;
-}
-
-[data-theme="dark"] .filter-btn.active {
-    color: #04201d;
+    background: var(--brand);
+    border-color: var(--brand);
+    color: var(--on-brand);
 }
 
 .projects {

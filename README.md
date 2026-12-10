@@ -1,8 +1,9 @@
 # Felipe Porfirio · Portfolio
 
-Personal portfolio of **Felipe Porfirio**, Senior Data Engineer (SQL Server performance, ETL/ELT, Databricks, Delta Lake and RAG pipelines).
+Site of **Felipe Porfirio**: a commercial home page (custom systems, websites and Business Intelligence) plus a
+technical portfolio as Senior Data Engineer (SQL Server performance, ETL/ELT, Databricks, Delta Lake and RAG pipelines).
 
-🔗 **Live site:** https://felipeporfiriolima.github.io/ · [Versão em português](https://felipeporfiriolima.github.io/pt/)
+🔗 **Live site:** https://felipeporfiriolima.github.io/ · **Technical portfolio:** [PT](https://felipeporfiriolima.github.io/carreira/) · [EN](https://felipeporfiriolima.github.io/carreira/en/)
 
 ## Featured projects
 
@@ -17,16 +18,23 @@ Personal portfolio of **Felipe Porfirio**, Senior Data Engineer (SQL Server perf
 ## Structure
 
 ```
-index.html            English page
-pt/index.html         Portuguese page
-css/styles.css        Start Bootstrap Resume theme (Bootstrap 5), unmodified
-css/custom.css        Portfolio theme: colors, light/dark mode, components
-js/scripts.js         Scrollspy, theme toggle, project filters
-assets/docs/          Resume PDFs (EN and PT)
-assets/img/           Profile photo, favicon, social share images
+index.html              Main page (commercial, PT-BR)
+css/home.css            Main page styles
+assets/img/home/        Main page project illustrations (SVG)
+carreira/index.html     Technical portfolio, Portuguese
+carreira/en/index.html  Technical portfolio, English
+pt/index.html           Redirect from the old /pt/ address to /carreira/
+css/styles.css          Start Bootstrap Resume theme (Bootstrap 5), unmodified
+css/custom.css          Technical portfolio theme: colors, light/dark mode, components
+js/scripts.js           Scrollspy, theme toggle, project filters
+assets/docs/            Resume PDFs (EN and PT)
+assets/img/             Profile photo, favicon, social share images
 ```
 
-When adding a project, update **both** `index.html` and `pt/index.html`. The `data-category` attribute on each
+The whole site uses one palette: graphite `#171b22` / `#20252e` and gold `#cba967` (`#85652d` for gold text on light
+backgrounds). It is defined in `css/home.css` and mirrored in the tokens at the top of `css/custom.css`.
+
+When adding a technical project, update **both** `carreira/index.html` and `carreira/en/index.html`. The `data-category` attribute on each
 `.project-item` (`ai`, `databricks`, `sql`) controls the filters.
 
 ## Run locally
